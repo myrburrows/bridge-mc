@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>Bridge MC</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, viewport-fit=cover"
+  >
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+
+<body>
+
+  <div class="app">
+
+
+    <!-- Header -->
+
+    <div class="card header-card">
+
+      <div class="header-row">
+
+        <div class="header-left">
+          Multiple Choice
+        </div>
+
+        <div class="header-center">
+          Bridge MC
+        </div>
+
+        <div class="header-right" id="questionCountLine">
+        </div>
+
+      </div>
+
+      <div
+        class="status"
+        id="status" role="status">
+      </div>
+
+    </div>
+
+
+    <div class="database-status" id="databaseStatus" role="status">Loading database… · v1.0</div>
+    <!-- Topic Selector -->
+
+    <div
+      class="card topic-card"
+      id="topicCard">
+
+      <div class="topic-row">
+
+        <div class="topic-label">
+          Topic
+        </div>
+
+        <select
+          class="topic-select"
+          id="topicSelect">
+        </select>
+
+      </div>
+
+    </div>
+
+
+    <!-- Quiz -->
+
+    <div
+      class="card hidden"
+      id="gameCard">
+
+      <div class="game-stack">
+
+
+        <!-- Optional image -->
+
+        <div
+          class="photo-block hidden"
+          id="photoBlock">
+
+          <img
+            id="questionImage"
+            alt="Question image">
+
+        </div>
+
+
+        <!-- Topic / sub-topic -->
+
+        <div
+          class="subtopic-line"
+          id="subtopicLine">
+        </div>
+
+
+        <!-- Progress / Score -->
+
+        <div class="score-grid">
+
+          <div class="score-box">
+
+            <div class="score-label">
+              Question
+            </div>
+
+            <div
+              class="score-value"
+              id="questionProgress">
+              1 / 1
+            </div>
+
+          </div>
+
+
+          <div class="score-box">
+
+            <div class="score-label">
+              Score
+            </div>
+
+            <div
+              class="score-value"
+              id="totalScore">
+              0 / 0
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- Question -->
+
+        <div
+          class="question-text"
+          id="questionText">
+        </div>
+
+
+
+
+
+        <!-- Answers -->
+
+        <div
+          class="choices"
+          id="choicesContainer">
+        </div>
+
+
+        <div class="controls">
+
+          <button
+            class="btn-primary"
+            id="submitBtn">
+
+            Submit Answer
+
+          </button>
+
+
+          <button
+            class="btn-secondary"
+            id="nextBtn"
+            disabled>
+
+            Next
+
+          </button>
+
+        </div>
+        <!-- Optional Column O display -->
+
+        <div
+          class="bridge-display hidden"
+          id="bridgeDisplay" aria-live="polite">
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- Final Score -->
+
+    <div
+      class="card hidden"
+      id="finalCard">
+
+      <div class="final-box">
+
+        <div class="final-title">
+          Topic complete
+        </div>
+
+        <div
+          class="final-score"
+          id="finalScore">
+        </div>
+
+        <div
+          class="small-note"
+          id="finalDetail">
+        </div>
+
+
+        <div class="final-actions">
+
+          <button
+            class="btn-primary"
+            id="playAgainBtn">
+
+            Play Topic Again
+
+          </button>
+
+
+          <button
+            class="btn-secondary"
+            id="shareBtn">
+
+            Share Result
+
+          </button>
+
+        </div>
+
+
+        <div
+          class="small-note hidden"
+          id="shareStatus"
+          style="margin-top:10px;">
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <script src="app.js" defer></script>
+
+</body>
+
+</html>
