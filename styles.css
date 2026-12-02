@@ -492,3 +492,28 @@
 .bridge-display { white-space: pre-wrap; text-align: left; overflow-wrap: anywhere; }
 .database-status { font-size: 14px; color: var(--muted); text-align: center; margin: 8px 0; }
 .explanation-heading { display: block; color: var(--accent); margin-bottom: 8px; }
+
+/* Compact touch layout — desktop rules remain unchanged. */
+@media (hover: none), (pointer: coarse) {
+  .app { max-width: 760px; margin: 0 auto; }
+  .header-left, .header-right, .status, .small-note { font-size: 13px; }
+  .header-center { font-size: 20px; }
+  .topic-label { font-size: 16px; }
+  .topic-row { grid-template-columns: auto minmax(0, 1fr); }
+  .topic-select { font-size: 18px; padding: 10px 8px; min-width: 0; }
+  .photo-block { height: 180px; min-height: 180px; max-height: 180px; }
+  .subtopic-line { font-size: 20px; margin-bottom: 8px; }
+  .score-box { padding: 8px 12px; }
+  .score-label { font-size: 14px; }
+  .score-value { font-size: 24px; margin-top: 3px; }
+  .question-text { font-size: 22px; line-height: 1.25; }
+  .bridge-display { font-size: 20px; padding: 10px; margin: 10px 0 4px; }
+  .choices { gap: 7px; }
+  .choice-btn { font-size: 20px; padding: 11px 12px; min-height: 44px; line-height: 1.25; }
+  button { font-size: 18px; padding: 12px 8px; min-height: 44px; }
+  .controls { gap: 8px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #submitBtn, #nextBtn { margin-top: 4px; }
+  .final-title { font-size: 24px; }
+  .final-score { font-size: 34px; }
+  #finalDetail { font-size: 20px; }
+}

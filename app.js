@@ -205,10 +205,10 @@
         try { localStorage.setItem(CACHE_KEY, JSON.stringify(database)); backup = true; } catch (_) {}
       } catch (err) {
         try { database = validateDatabase(JSON.parse(localStorage.getItem(CACHE_KEY))); source = 'Offline backup loaded'; backup = true; }
-        catch (_) { setStatus('Could not load bridge.json. Upload your exported database and reload.'); document.getElementById('databaseStatus').textContent = 'Database unavailable · v1.0'; return; }
+        catch (_) { setStatus('Could not load bridge.json. Upload your exported database and reload.'); document.getElementById('databaseStatus').textContent = 'Database unavailable · v1.1'; return; }
       }
       const topics = [...new Set(database.map(q => q.topic))];
-      document.getElementById('databaseStatus').textContent = `${source} · ${backup ? 'Offline backup available · ' : ''}${database.length} questions · ${topics.length} topics · v1.0`;
+      document.getElementById('databaseStatus').textContent = `${source} · ${backup ? 'Offline backup available · ' : ''}${database.length} questions · ${topics.length} topics · v1.1`;
       populateTopicSelect(topics);
       els.topicSelect.value = topics[0];
       setLoading(false);
